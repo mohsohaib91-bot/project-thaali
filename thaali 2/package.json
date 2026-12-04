@@ -1,0 +1,10 @@
+{
+  "name": "thaali",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Thaali: meal and calorie tracker for Indian and Pakistani food",
+  "scripts": {
+    "preview": "npx serve www",
+    "ai-server": "node server/server.js"
+  }
+}

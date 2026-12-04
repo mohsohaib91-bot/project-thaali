@@ -1,0 +1,9 @@
+{
+  "appId": "com.yourname.thaali",
+  "appName": "Thaali",
+  "webDir": "www",
+  "backgroundColor": "#1B2559",
+  "android": {
+    "allowMixedContent": false
+  }
+}
